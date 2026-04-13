@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amine Bourkib — Développeur Web</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">AB<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="btn-nav">Me contacter</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible pour de nouveaux projets
+      </div>
+      <h1 class="hero-title">
+        Bonjour, je suis<br/>
+        <span class="gradient-text">Amine Bourkib</span>
+      </h1>
+      <p class="hero-subtitle">Développeur Web Full-Stack</p>
+      <p class="hero-desc">
+        Je crée des sites web modernes, rapides et sur-mesure qui transforment
+        votre vision en expérience digitale mémorable.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost">Travailler ensemble</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Projets réalisés</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Clients satisfaits</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Ans d'expérience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">portfolio.js</span>
+        </div>
+        <div class="code-body">
+          <div class="code-line"><span class="kw">const</span> <span class="var">developer</span> = {</div>
+          <div class="code-line pl">  <span class="str">name</span>: <span class="val">"Amine Bourkib"</span>,</div>
+          <div class="code-line pl">  <span class="str">role</span>: <span class="val">"Full-Stack Dev"</span>,</div>
+          <div class="code-line pl">  <span class="str">passion</span>: <span class="val">"Web &amp; Design"</span>,</div>
+          <div class="code-line pl">  <span class="str">available</span>: <span class="bool">true</span>,</div>
+          <div class="code-line pl">  <span class="str">skills</span>: [</div>
+          <div class="code-line pl2">    <span class="val">"React"</span>, <span class="val">"Node.js"</span>,</div>
+          <div class="code-line pl2">    <span class="val">"PHP"</span>, <span class="val">"Laravel"</span></div>
+          <div class="code-line pl">  ]</div>
+          <div class="code-line">};</div>
+          <div class="code-line mt"></div>
+          <div class="code-line"><span class="fn">hire</span>(<span class="var">developer</span>)<span class="cursor">|</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">À propos</span>
+        <h2 class="section-title">Qui suis-je ?</h2>
+        <p class="section-desc">Développeur passionné, toujours prêt à transformer vos idées en réalité digitale</p>
+      </div>
+      <div class="about-grid">
+
+        <!-- COLONNE PHOTO -->
+        <div class="about-image-wrap">
+          <div class="about-photo-container">
+            <div class="about-photo-ring"></div>
+            <div class="about-photo-ring ring2"></div>
+            <div class="about-photo-frame">
+              <div class="ab-logo">
+                <div class="ab-glow"></div>
+                <span class="ab-text">AB</span>
+                <div class="ab-particles">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <!-- Floating badges -->
+
+            <div class="float-badge fb-bottom">
+              <span class="fb-icon">⭐</span>
+              <div class="fb-text">
+                <strong>5.0 / 5.0</strong>
+                <small>10+ avis clients</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLONNE TEXTE -->
+        <div class="about-text">
+          <div class="about-name-block">
+            <h3 class="about-name">Amine Bourkib</h3>
+            <span class="about-role-chip">Full-Stack Developer</span>
+          </div>
+
+          <p class="about-lead">
+            Passionné de code et de design, je crée des expériences web qui marquent les esprits.
+            Chaque projet est pour moi une opportunité de livrer quelque chose d'exceptionnel.
+          </p>
+          <p class="about-body">
+            Avec plus de <strong>3 ans d'expérience</strong>, j'ai accompagné des entrepreneurs,
+            des startups et des PME dans leur transformation digitale. De la landing page soignée
+            au système complet avec back-office, je m'adapte à chaque vision et chaque budget.
+          </p>
+
+          <!-- Mini stats -->
+          <div class="about-stats-row">
+            <div class="about-stat">
+              <span class="as-num">10+</span>
+              <span class="as-label">Projets livrés</span>
+            </div>
+            <div class="about-stat">
+              <span class="as-num">3+</span>
+              <span class="as-label">Ans d'expérience</span>
+            </div>
+            <div class="about-stat">
+              <span class="as-num">100%</span>
+              <span class="as-label">Satisfaction</span>
+            </div>
+            <div class="about-stat">
+              <span class="as-num">&lt;24h</span>
+              <span class="as-label">Temps de réponse</span>
+            </div>
+          </div>
+
+          <!-- Ce que j'apporte -->
+          <div class="about-values">
+            <div class="about-value-item">
+              <div class="avi-icon">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <strong>Code propre & maintenable</strong>
+                <p>Je livre du code commenté, structuré et scalable.</p>
+              </div>
+            </div>
+            <div class="about-value-item">
+              <div class="avi-icon">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <strong>Livraison dans les délais</strong>
+                <p>Je respecte toujours les deadlines fixées ensemble.</p>
+              </div>
+            </div>
+            <div class="about-value-item">
+              <div class="avi-icon">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <strong>Communication transparente</strong>
+                <p>Suivi régulier, mises à jour constantes tout au long du projet.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <a href="#contact" class="btn btn-primary">Discutons de votre projet</a>
+            <a href="#portfolio" class="btn btn-ghost">Voir mes réalisations</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Compétences</span>
+        <h2 class="section-title">Mon stack technique</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Front-End</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-icon html">HTML5</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">HTML / CSS</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon js">JS</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon react">Re</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">React.js</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Back-End</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-icon node">No</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">Node.js</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon php">PHP</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">PHP / Laravel</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon db">DB</div>
+              <div class="skill-bar-wrap">
+                <div class="skill-name">MySQL / MongoDB</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Outils & Autres</h3>
+          <div class="skill-tags">
+            <span class="stag">WordPress</span>
+            <span class="stag">Git / GitHub</span>
+            <span class="stag">Figma</span>
+            <span class="stag">REST API</span>
+            <span class="stag">Docker</span>
+            <span class="stag">SEO</span>
+            <span class="stag">Tailwind CSS</span>
+            <span class="stag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Services</span>
+        <h2 class="section-title">Ce que je propose</h2>
+        <p class="section-desc">Des solutions web adaptées à chaque besoin et budget</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card featured">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <span class="service-badge">Populaire</span>
+          <h3>Site Web Vitrine</h3>
+          <p>Création d'un site professionnel qui reflète votre image de marque et attire vos clients.</p>
+          <ul class="service-list">
+            <li>Design moderne & responsive</li>
+            <li>Optimisé SEO</li>
+            <li>Rapide & sécurisé</li>
+            <li>Formulaire de contact</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Demander un devis</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Application Web</h3>
+          <p>Développement d'applications web sur mesure avec interface intuitive et back-end solide.</p>
+          <ul class="service-list">
+            <li>Architecture scalable</li>
+            <li>Authentification sécurisée</li>
+            <li>Panel d'administration</li>
+            <li>API REST / intégrations</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Demander un devis</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h3>E-Commerce</h3>
+          <p>Boutique en ligne complète avec gestion des produits, paiement sécurisé et suivi des commandes.</p>
+          <ul class="service-list">
+            <li>WooCommerce / custom</li>
+            <li>Paiement en ligne</li>
+            <li>Gestion des stocks</li>
+            <li>Dashboard vendeur</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Demander un devis</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Refonte & Maintenance</h3>
+          <p>Modernisation de votre site existant et maintenance technique pour qu'il reste toujours au top.</p>
+          <ul class="service-list">
+            <li>Audit complet</li>
+            <li>Optimisation performances</li>
+            <li>Mise à jour sécurité</li>
+            <li>Support réactif</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Demander un devis</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Mes derniers projets</h2>
+        <p class="section-desc">Des réalisations concrètes, organisées par type de projet</p>
+      </div>
+
+      <!-- FILTRES -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">Tous les projets</button>
+        <button class="filter-btn" data-filter="vitrine">
+          <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1 5h14M5 5v9" stroke="currentColor" stroke-width="1.5"/></svg>
+          Vitrine
+        </button>
+        <button class="filter-btn" data-filter="ecommerce">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2h2l2 7h6l1.5-4.5H5"/><circle cx="7" cy="13" r="1"/><circle cx="12" cy="13" r="1"/></svg>
+          E-Commerce
+        </button>
+        <button class="filter-btn" data-filter="app">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="14" height="10" rx="1.5"/><path d="M5 7h6M5 10h4"/></svg>
+          Application
+        </button>
+      </div>
+
+      <!-- ═══════════════════════════
+           CATÉGORIE : VITRINE
+      ══════════════════════════════ -->
+      <div class="pf-category-block" id="cat-vitrine">
+        <div class="pf-cat-label vitrine-label">
+          <span class="pf-cat-icon">🖥</span>
+          Sites Vitrine
+          <span class="pf-cat-count">3 projets</span>
+        </div>
+        <div class="pf-row">
+
+          <!-- Vitrine 1 — Cabinet d'Architecte -->
+          <div class="pf-card" data-category="vitrine">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span>
+                <span class="b-dot b-yellow"></span>
+                <span class="b-dot b-green"></span>
+                <div class="b-url">archi-design.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80" alt="Cabinet d'Architecte" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge vitrine">Vitrine</span>
+                  <h3>Cabinet d'Architecte</h3>
+                </div>
+                <div class="pf-card-num">01</div>
+              </div>
+              <p>Site élégant avec galerie de projets, présentation de l'équipe et formulaire de contact. Design minimaliste haut de gamme.</p>
+              <div class="pf-tech-stack">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>GSAP</span>
+                <span>Figma</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 10 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vitrine 2 — Restaurant -->
+          <div class="pf-card" data-category="vitrine">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">lejardin-restaurant.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Restaurant Gastronomique" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge vitrine">Vitrine</span>
+                  <h3>Restaurant Gastronomique</h3>
+                </div>
+                <div class="pf-card-num">02</div>
+              </div>
+              <p>Site avec hero plein écran, menu interactif, système de réservation en ligne et galerie de plats en carousel.</p>
+              <div class="pf-tech-stack">
+                <span>WordPress</span>
+                <span>Elementor</span>
+                <span>CSS3</span>
+                <span>OpenTable API</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 7 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vitrine 3 — Clinique Dentaire -->
+          <div class="pf-card" data-category="vitrine">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">dentalsmile-clinic.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Clinique Dentaire" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge vitrine">Vitrine</span>
+                  <h3>Clinique Dentaire</h3>
+                </div>
+                <div class="pf-card-num">03</div>
+              </div>
+              <p>Site médical professionnel avec prise de rendez-vous en ligne, présentation des services et avis patients.</p>
+              <div class="pf-tech-stack">
+                <span>React.js</span>
+                <span>Tailwind CSS</span>
+                <span>Node.js</span>
+                <span>Calendly API</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 14 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════
+           CATÉGORIE : E-COMMERCE
+      ══════════════════════════════ -->
+      <div class="pf-category-block" id="cat-ecommerce">
+        <div class="pf-cat-label ecommerce-label">
+          <span class="pf-cat-icon">🛍</span>
+          E-Commerce
+          <span class="pf-cat-count">3 projets</span>
+        </div>
+        <div class="pf-row">
+
+          <!-- Ecommerce 1 — Boutique Mode -->
+          <div class="pf-card" data-category="ecommerce">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">luxe-fashion.store</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="Boutique Mode Luxe" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge ecommerce">E-Commerce</span>
+                  <h3>Boutique Mode Luxe</h3>
+                </div>
+                <div class="pf-card-num">04</div>
+              </div>
+              <p>Boutique haut de gamme avec catalogue filtrable, wishlist, panier, paiement Stripe et gestion des retours.</p>
+              <div class="pf-tech-stack">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Stripe</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 21 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ecommerce 2 — Épicerie Bio -->
+          <div class="pf-card" data-category="ecommerce">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">bio-market.ma</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Épicerie Bio en Ligne" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge ecommerce">E-Commerce</span>
+                  <h3>Épicerie Bio en Ligne</h3>
+                </div>
+                <div class="pf-card-num">05</div>
+              </div>
+              <p>Boutique de produits bio avec livraison, abonnement panier hebdomadaire, système de points fidélité et tracking commande.</p>
+              <div class="pf-tech-stack">
+                <span>WooCommerce</span>
+                <span>WordPress</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 18 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ecommerce 3 — Tech Store -->
+          <div class="pf-card" data-category="ecommerce">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">techzone-shop.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Tech Store Électronique" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge ecommerce">E-Commerce</span>
+                  <h3>Tech Store & Électronique</h3>
+                </div>
+                <div class="pf-card-num">06</div>
+              </div>
+              <p>Grande boutique high-tech avec comparateur de produits, fiches détaillées, avis clients et paiement en plusieurs fois.</p>
+              <div class="pf-tech-stack">
+                <span>Laravel</span>
+                <span>Vue.js</span>
+                <span>MySQL</span>
+                <span>CMI Pay</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 30 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════
+           CATÉGORIE : APPLICATION
+      ══════════════════════════════ -->
+      <div class="pf-category-block" id="cat-app">
+        <div class="pf-cat-label app-label">
+          <span class="pf-cat-icon">⚡</span>
+          Applications Web
+          <span class="pf-cat-count">3 projets</span>
+        </div>
+        <div class="pf-row">
+
+          <!-- App 1 — SaaS Dashboard -->
+          <div class="pf-card" data-category="app">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">analytica-saas.io/dashboard</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="SaaS Analytics Dashboard" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge app">Application</span>
+                  <h3>SaaS Analytics Dashboard</h3>
+                </div>
+                <div class="pf-card-num">07</div>
+              </div>
+              <p>Tableau de bord en temps réel avec graphiques interactifs, KPIs, gestion multi-utilisateurs et export de rapports PDF.</p>
+              <div class="pf-tech-stack">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Chart.js</span>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 25 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- App 2 — Gestion RH -->
+          <div class="pf-card" data-category="app">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">hrflow-app.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Plateforme RH" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge app">Application</span>
+                  <h3>Plateforme RH & Paie</h3>
+                </div>
+                <div class="pf-card-num">08</div>
+              </div>
+              <p>Système complet de gestion RH : employés, congés, fiches de paie automatiques, organigramme et notifications email.</p>
+              <div class="pf-tech-stack">
+                <span>Laravel</span>
+                <span>Vue.js</span>
+                <span>MySQL</span>
+                <span>PDF.js</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 35 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- App 3 — Réservation Hôtel -->
+          <div class="pf-card" data-category="app">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="b-dot b-red"></span><span class="b-dot b-yellow"></span><span class="b-dot b-green"></span>
+                <div class="b-url">bookstay-hotel.com</div>
+              </div>
+              <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Réservation Hôtelière" class="pf-mockup-img" loading="lazy" />
+            </div>
+            <div class="pf-card-info">
+              <div class="pf-card-header">
+                <div>
+                  <span class="pf-badge app">Application</span>
+                  <h3>Réservation Hôtelière</h3>
+                </div>
+                <div class="pf-card-num">09</div>
+              </div>
+              <p>Plateforme complète de réservation en ligne : disponibilités en temps réel, paiement sécurisé, panel admin et confirmation SMS.</p>
+              <div class="pf-tech-stack">
+                <span>Next.js</span>
+                <span>Node.js</span>
+                <span>Stripe</span>
+                <span>Twilio</span>
+              </div>
+              <div class="pf-card-footer">
+                <div class="pf-meta"><span class="pf-meta-item">⏱ 28 jours</span><span class="pf-meta-item">⭐ 5.0</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FIVERR CTA -->
+  <section class="section fiverr-cta">
+    <div class="container">
+      <div class="fiverr-cta-box">
+        <div class="fiverr-cta-icon">🚀</div>
+        <span class="section-tag">Fiverr</span>
+        <h2 class="fiverr-cta-title">Nouveau sur Fiverr, tarifs compétitifs !</h2>
+        <p class="fiverr-cta-text">
+          Nouveau sur Fiverr, je propose des tarifs compétitifs pour mes premiers clients.
+          La qualité de mon travail parle d'elle-même.
+          <strong>Soyez le premier à laisser un avis !</strong>
+        </p>
+        <a href="https://www.fiverr.com/amine_caude" target="_blank" class="btn btn-fiverr">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.004 15.588a.995.995 0 1 0 .002-1.99.995.995 0 0 0-.002 1.99zm-.996-3.705h-1.44c-.019-.49-.083-.852-.19-1.083-.107-.231-.292-.37-.554-.415V10.4h-.516v-.49h.516v-.15c.134-.058.229-.166.286-.326.057-.16.086-.39.086-.69v-.7h-2.137v.7c0 .3.029.53.086.69.057.16.152.268.286.326v.15H18.9v.49h.516v1.985c.007.13.01.26.01.39 0 .13-.003.26-.01.39H17.38v1.04h5.628v-1.04zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-.73 16.58H8.117v-5.13H6.862V9.07h1.255V7.862c0-1.03.492-2.607 2.607-2.607h1.913v2.26H11.28c-.228 0-.55.114-.55.6V9.07h1.967l-.23 2.38h-1.737v5.13z"/></svg>
+          Voir mon profil Fiverr
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Démarrons votre projet</h2>
+        <p class="section-desc">Disponible pour des projets freelance et des collaborations</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Parlons de votre projet</h3>
+          <p>Vous avez une idée ? Un projet à lancer ? N'hésitez pas à me contacter, je réponds généralement sous 24h.</p>
+          <div class="contact-links">
+            <a href="mailto:bourkibamine@gmail.com" class="contact-link">
+              <div class="contact-link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <span>bourkibamine@gmail.com</span>
+            </a>
+            <a href="https://www.fiverr.com/amine_caude" target="_blank" class="contact-link">
+              <div class="contact-link-icon fiverr-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.004 15.588a.995.995 0 1 0 .002-1.99.995.995 0 0 0-.002 1.99zm-.996-3.705h-1.44c-.019-.49-.083-.852-.19-1.083-.107-.231-.292-.37-.554-.415V10.4h-.516v-.49h.516v-.15c.134-.058.229-.166.286-.326.057-.16.086-.39.086-.69v-.7h-2.137v.7c0 .3.029.53.086.69.057.16.152.268.286.326v.15H18.9v.49h.516v1.985c.007.13.01.26.01.39 0 .13-.003.26-.01.39H17.38v1.04h5.628v-1.04z"/></svg>
+              </div>
+              <span>Mon profil Fiverr</span>
+            </a>
+            <a href="https://wa.me/212654661947" target="_blank" class="contact-link">
+              <div class="contact-link-icon wa-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              </div>
+              <span>WhatsApp / Appel</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/myklgldb" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nom complet</label>
+              <input type="text" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Sujet</label>
+            <select>
+              <option>Site web vitrine</option>
+              <option>Application web</option>
+              <option>E-Commerce</option>
+              <option>Refonte / Maintenance</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Décrivez votre projet..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Envoyer le message</button>
+          <div class="form-success" id="formSuccess">
+            Message envoyé ! Je vous réponds sous 24h.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">AB<span class="dot">.</span></a>
+        <nav class="footer-nav">
+          <a href="#about">À propos</a>
+          <a href="#skills">Compétences</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Amine Bourkib. Tous droits réservés.</p>
+        <p>Développé avec passion au Maroc</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
